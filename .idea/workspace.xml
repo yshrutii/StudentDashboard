@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="pie chart adding" />
+    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="initial commit">
+      <change afterPath="$PROJECT_DIR$/main1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -39,23 +42,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0001373467788506" />
-      <entry key="MS500" value="1.1989725731811658" />
-      <entry key="S2" value="2.5284510723397045" />
-      <entry key="S5" value="4.2894731054430455" />
-      <entry key="S10" value="5.653303677951315" />
-      <entry key="S30" value="7.065389773200149" />
-      <entry key="S60" value="7.510039841223728" />
-      <entry key="M2" value="7.766645653975264" />
-      <entry key="M5" value="9.056160977116742" />
-      <entry key="M10" value="13.383229893236296" />
-      <entry key="M15" value="17.372263381690814" />
-      <entry key="M30" value="24.59864618702909" />
-      <entry key="H1" value="30.255344610083302" />
-      <entry key="H2" value="33.821517309834626" />
-      <entry key="H4" value="35.82767702709052" />
-      <entry key="D1" value="37.62580384275069" />
-      <entry key="W1" value="37.946237831567885" />
+      <entry key="MS100" value="1.3449236971004683" />
+      <entry key="MS500" value="3.1007612122681634" />
+      <entry key="S2" value="6.363537204602065" />
+      <entry key="S5" value="8.729686011967619" />
+      <entry key="S10" value="10.084248765491125" />
+      <entry key="S30" value="11.28364328733439" />
+      <entry key="S60" value="11.761850675357868" />
+      <entry key="M2" value="12.843386224747785" />
+      <entry key="M5" value="15.96291152909031" />
+      <entry key="M10" value="20.899507933326962" />
+      <entry key="M15" value="25.24741067319117" />
+      <entry key="M30" value="33.48859102452036" />
+      <entry key="H1" value="40.28012435617565" />
+      <entry key="H2" value="44.69936303255122" />
+      <entry key="H4" value="47.2284284938129" />
+      <entry key="D1" value="49.52019527154709" />
+      <entry key="W1" value="49.931004487409695" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -77,23 +80,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9331629287753626" />
-      <entry key="MS500" value="1.182602141720761" />
-      <entry key="S2" value="2.5165717511312096" />
-      <entry key="S5" value="4.27649186336335" />
-      <entry key="S10" value="5.642764257310361" />
-      <entry key="S30" value="7.060358515787426" />
-      <entry key="S60" value="7.507277040708261" />
-      <entry key="M2" value="7.765176233453573" />
-      <entry key="M5" value="9.055200894046575" />
-      <entry key="M10" value="13.382060631890788" />
-      <entry key="M15" value="17.371012482854677" />
-      <entry key="M30" value="24.597554978730745" />
-      <entry key="H1" value="30.25460419794216" />
-      <entry key="H2" value="33.82108350907623" />
-      <entry key="H4" value="35.827441916717795" />
-      <entry key="D1" value="37.62576190716085" />
-      <entry key="W1" value="37.946231770336546" />
+      <entry key="MS100" value="1.2660201056582625" />
+      <entry key="MS500" value="3.0241288585138415" />
+      <entry key="S2" value="6.280845459391414" />
+      <entry key="S5" value="8.680986574645296" />
+      <entry key="S10" value="10.05616921927086" />
+      <entry key="S30" value="11.273291754739255" />
+      <entry key="S60" value="11.756490833363243" />
+      <entry key="M2" value="12.840500429768635" />
+      <entry key="M5" value="15.961398548934463" />
+      <entry key="M10" value="20.898183238426526" />
+      <entry key="M15" value="25.24609207785223" />
+      <entry key="M30" value="33.48745561648629" />
+      <entry key="H1" value="40.27934128668628" />
+      <entry key="H2" value="44.698898154238236" />
+      <entry key="H4" value="47.22817458808515" />
+      <entry key="D1" value="49.52014966679874" />
+      <entry key="W1" value="49.930997887658755" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -105,22 +108,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;graph-update&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "graph-update",
+    "last_opened_file_path": "C:/Users/yshru/PycharmProjects/PythonProject1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\yshru\PycharmProjects\PythonProject1" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration default="true" type="DjangoTestsConfigurationType">
       <module name="StudentDashboard" />
@@ -373,7 +382,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798706345056</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1798706691819</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1798706691819</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -384,17 +401,7 @@
     <MESSAGE value="add students data" />
     <MESSAGE value="graph" />
     <MESSAGE value="pie chart adding" />
-    <option name="LAST_COMMIT_MESSAGE" value="pie chart adding" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/main.py</url>
-          <line>685</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
 </project>
