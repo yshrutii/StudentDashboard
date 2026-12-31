@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/StudentDashboard.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="add students data">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/students.json" beforeDir="false" afterPath="$PROJECT_DIR$/students.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,27 +22,44 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "yshrutii"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/yshrutii/StudentDashBoard.git",
+    "accountId": "48b8a81e-e0ea-4466-af43-f1f13ebc0d12"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="S5" value="1.0000000026002902" />
+      <entry key="S10" value="1.0001744145635942" />
+      <entry key="S30" value="1.292057724539025" />
+      <entry key="S60" value="2.885837363976114" />
+      <entry key="M2" value="6.028069019031187" />
+      <entry key="M5" value="11.949040909712425" />
+      <entry key="M10" value="17.45657213089473" />
+      <entry key="M15" value="20.47840676822773" />
+      <entry key="M30" value="24.516342468919866" />
+      <entry key="H1" value="27.043888048844803" />
+      <entry key="H2" value="28.463457805355933" />
+      <entry key="H4" value="29.21644124273791" />
+      <entry key="D1" value="29.86722446448371" />
+      <entry key="W1" value="29.980977830569692" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -67,23 +81,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0610000756361103E-8" />
-      <entry key="MS500" value="0.025418099941628938" />
-      <entry key="S2" value="0.39928755172158575" />
-      <entry key="S5" value="0.6926507491828289" />
-      <entry key="S10" value="0.8322564203313958" />
-      <entry key="S30" value="0.9406304885642549" />
-      <entry key="S60" value="0.9698610666297802" />
-      <entry key="M2" value="0.984815244921493" />
-      <entry key="M5" value="0.9938982024378951" />
-      <entry key="M10" value="0.9969444329740224" />
-      <entry key="M15" value="0.9979619165169341" />
-      <entry key="M30" value="0.9989804385056467" />
-      <entry key="H1" value="0.999490089248336" />
-      <entry key="H2" value="0.9997450121147572" />
-      <entry key="H4" value="0.9998724979289896" />
-      <entry key="D1" value="0.9999787485258007" />
-      <entry key="W1" value="0.9999969640474635" />
+      <entry key="MS100" value="3.199202646138581E-4" />
+      <entry key="MS500" value="0.19999003208318814" />
+      <entry key="S2" value="0.6687319723860247" />
+      <entry key="S5" value="0.8513356819774689" />
+      <entry key="S10" value="0.9228527541943651" />
+      <entry key="S30" value="1.2654781905336507" />
+      <entry key="S60" value="2.8721538127809496" />
+      <entry key="M2" value="6.020865311895948" />
+      <entry key="M5" value="11.94528566181378" />
+      <entry key="M10" value="17.453782871922563" />
+      <entry key="M15" value="20.476121649403883" />
+      <entry key="M30" value="24.514881361324267" />
+      <entry key="H1" value="27.043050085013288" />
+      <entry key="H2" value="28.46300758217993" />
+      <entry key="H4" value="29.216207703009193" />
+      <entry key="D1" value="29.8671843146244" />
+      <entry key="W1" value="29.980972064081655" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,22 +109,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "graph-update",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration default="true" type="DjangoTestsConfigurationType">
       <module name="StudentDashboard" />
@@ -323,9 +337,31 @@
       <updated>1795761566370</updated>
       <workItem from="1795761567406" duration="117000" />
     </task>
+    <task id="LOCAL-00001" summary="student dashboard graph added">
+      <option name="closed" value="true" />
+      <created>1798700106136</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798700106136</updated>
+    </task>
+    <task id="LOCAL-00002" summary="add students data">
+      <option name="closed" value="true" />
+      <created>1798700304966</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798700304966</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="student dashboard graph added" />
+    <MESSAGE value="add students data" />
+    <option name="LAST_COMMIT_MESSAGE" value="add students data" />
   </component>
 </project>
