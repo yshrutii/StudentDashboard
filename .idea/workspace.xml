@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="initial commit">
-      <change afterPath="$PROJECT_DIR$/main1.py" afterDir="false" />
+    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="added bar chart">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,23 +42,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3449236971004683" />
-      <entry key="MS500" value="3.1007612122681634" />
-      <entry key="S2" value="6.363537204602065" />
-      <entry key="S5" value="8.729686011967619" />
-      <entry key="S10" value="10.084248765491125" />
-      <entry key="S30" value="11.28364328733439" />
-      <entry key="S60" value="11.761850675357868" />
-      <entry key="M2" value="12.843386224747785" />
-      <entry key="M5" value="15.96291152909031" />
-      <entry key="M10" value="20.899507933326962" />
-      <entry key="M15" value="25.24741067319117" />
-      <entry key="M30" value="33.48859102452036" />
-      <entry key="H1" value="40.28012435617565" />
-      <entry key="H2" value="44.69936303255122" />
-      <entry key="H4" value="47.2284284938129" />
-      <entry key="D1" value="49.52019527154709" />
-      <entry key="W1" value="49.931004487409695" />
+      <entry key="MS100" value="1.0000000005749596" />
+      <entry key="MS500" value="1.01994329112482" />
+      <entry key="S2" value="1.9942255891690739" />
+      <entry key="S5" value="3.6004855700703287" />
+      <entry key="S10" value="4.782431667984974" />
+      <entry key="S30" value="6.070033575814736" />
+      <entry key="S60" value="6.5031227019162285" />
+      <entry key="M2" value="6.750583005413903" />
+      <entry key="M5" value="7.720099677890701" />
+      <entry key="M10" value="11.698907674060898" />
+      <entry key="M15" value="16.369813285242884" />
+      <entry key="M30" value="27.42186080225573" />
+      <entry key="H1" value="38.459799824677916" />
+      <entry key="H2" value="46.50448014774367" />
+      <entry key="H4" value="51.399562111674975" />
+      <entry key="D1" value="56.0130678738638" />
+      <entry key="W1" value="56.85763497349174" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,23 +80,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2660201056582625" />
-      <entry key="MS500" value="3.0241288585138415" />
-      <entry key="S2" value="6.280845459391414" />
-      <entry key="S5" value="8.680986574645296" />
-      <entry key="S10" value="10.05616921927086" />
-      <entry key="S30" value="11.273291754739255" />
-      <entry key="S60" value="11.756490833363243" />
-      <entry key="M2" value="12.840500429768635" />
-      <entry key="M5" value="15.961398548934463" />
-      <entry key="M10" value="20.898183238426526" />
-      <entry key="M15" value="25.24609207785223" />
-      <entry key="M30" value="33.48745561648629" />
-      <entry key="H1" value="40.27934128668628" />
-      <entry key="H2" value="44.698898154238236" />
-      <entry key="H4" value="47.22817458808515" />
-      <entry key="D1" value="49.52014966679874" />
-      <entry key="W1" value="49.930997887658755" />
+      <entry key="MS100" value="0.9265880624050375" />
+      <entry key="MS500" value="1.0044132143782663" />
+      <entry key="S2" value="1.985172089520303" />
+      <entry key="S5" value="3.592923303389016" />
+      <entry key="S10" value="4.776853792966058" />
+      <entry key="S30" value="6.0673815819383" />
+      <entry key="S60" value="6.501648542189454" />
+      <entry key="M2" value="6.749801779601611" />
+      <entry key="M5" value="7.7196987186097195" />
+      <entry key="M10" value="11.698443214899982" />
+      <entry key="M15" value="16.369212808807884" />
+      <entry key="M30" value="27.421112961045704" />
+      <entry key="H1" value="38.459160575710435" />
+      <entry key="H2" value="46.50405549746205" />
+      <entry key="H4" value="51.39931652238147" />
+      <entry key="D1" value="56.01302158867574" />
+      <entry key="W1" value="56.85762821954455" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -390,7 +390,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798706691819</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="added bar chart">
+      <option name="closed" value="true" />
+      <created>1798714165031</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1798714165031</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -402,6 +410,7 @@
     <MESSAGE value="graph" />
     <MESSAGE value="pie chart adding" />
     <MESSAGE value="initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
+    <MESSAGE value="added bar chart" />
+    <option name="LAST_COMMIT_MESSAGE" value="added bar chart" />
   </component>
 </project>
