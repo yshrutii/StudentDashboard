@@ -1,0 +1,15 @@
+[
+    {
+        "student_id": "111",
+        "name": "shruti",
+        "subjects": {
+            "physics": 4.0,
+            "chemistry": 5.0,
+            "biology": 9.0
+        },
+        "study_date": "15-08-2008",
+        "total_hours": 18.0,
+        "average_hours": 6.0,
+        "status": "Good Study Schedule"
+    }
+]
