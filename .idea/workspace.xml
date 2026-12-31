@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="add students data">
+    <list default="true" id="da494c49-bd5b-4c0f-967d-9c879a1a02ef" name="Changes" comment="graph">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/students.json" beforeDir="false" afterPath="$PROJECT_DIR$/students.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,37 +27,37 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "yshrutii"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yshrutii&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/yshrutii/StudentDashBoard.git",
-    "accountId": "48b8a81e-e0ea-4466-af43-f1f13ebc0d12"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yshrutii/StudentDashBoard.git&quot;,
+    &quot;accountId&quot;: &quot;48b8a81e-e0ea-4466-af43-f1f13ebc0d12&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000026002902" />
-      <entry key="S10" value="1.0001744145635942" />
-      <entry key="S30" value="1.292057724539025" />
-      <entry key="S60" value="2.885837363976114" />
-      <entry key="M2" value="6.028069019031187" />
-      <entry key="M5" value="11.949040909712425" />
-      <entry key="M10" value="17.45657213089473" />
-      <entry key="M15" value="20.47840676822773" />
-      <entry key="M30" value="24.516342468919866" />
-      <entry key="H1" value="27.043888048844803" />
-      <entry key="H2" value="28.463457805355933" />
-      <entry key="H4" value="29.21644124273791" />
-      <entry key="D1" value="29.86722446448371" />
-      <entry key="W1" value="29.980977830569692" />
+      <entry key="MS100" value="1.0001431683287636" />
+      <entry key="MS500" value="1.170282254330061" />
+      <entry key="S2" value="1.6423804980354935" />
+      <entry key="S5" value="1.8377548275061513" />
+      <entry key="S10" value="1.915289477436593" />
+      <entry key="S30" value="1.970926057114153" />
+      <entry key="S60" value="1.9853835027677524" />
+      <entry key="M2" value="2.0113270038759214" />
+      <entry key="M5" value="3.1822120004533745" />
+      <entry key="M10" value="7.496220259736061" />
+      <entry key="M15" value="11.478338452217315" />
+      <entry key="M30" value="18.679515139563136" />
+      <entry key="H1" value="24.30666343434989" />
+      <entry key="H2" value="27.850606007677044" />
+      <entry key="H4" value="29.84318570469287" />
+      <entry key="D1" value="31.628532653925795" />
+      <entry key="W1" value="31.946631328136494" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.199202646138581E-4" />
-      <entry key="MS500" value="0.19999003208318814" />
-      <entry key="S2" value="0.6687319723860247" />
-      <entry key="S5" value="0.8513356819774689" />
-      <entry key="S10" value="0.9228527541943651" />
-      <entry key="S30" value="1.2654781905336507" />
-      <entry key="S60" value="2.8721538127809496" />
-      <entry key="M2" value="6.020865311895948" />
-      <entry key="M5" value="11.94528566181378" />
-      <entry key="M10" value="17.453782871922563" />
-      <entry key="M15" value="20.476121649403883" />
-      <entry key="M30" value="24.514881361324267" />
-      <entry key="H1" value="27.043050085013288" />
-      <entry key="H2" value="28.46300758217993" />
-      <entry key="H4" value="29.216207703009193" />
-      <entry key="D1" value="29.8671843146244" />
-      <entry key="W1" value="29.980972064081655" />
+      <entry key="MS100" value="0.9267198036184598" />
+      <entry key="MS500" value="1.1523393931990307" />
+      <entry key="S2" value="1.6359094084943955" />
+      <entry key="S5" value="1.8348385746251261" />
+      <entry key="S10" value="1.913766306288186" />
+      <entry key="S30" value="1.970402774891606" />
+      <entry key="S60" value="1.985119712661785" />
+      <entry key="M2" value="2.011172346011929" />
+      <entry key="M5" value="3.1817864796463735" />
+      <entry key="M10" value="7.4953152730143575" />
+      <entry key="M15" value="11.477262980959893" />
+      <entry key="M30" value="18.678512201757233" />
+      <entry key="H1" value="24.305967819507657" />
+      <entry key="H2" value="27.850194897486247" />
+      <entry key="H4" value="29.842962034427657" />
+      <entry key="D1" value="31.628492640403564" />
+      <entry key="W1" value="31.94662554189458" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,22 +107,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "graph-update",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;graph-update&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration default="true" type="DjangoTestsConfigurationType">
       <module name="StudentDashboard" />
@@ -353,7 +351,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798700304966</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="graph">
+      <option name="closed" value="true" />
+      <created>1798701710383</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798701710383</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -362,6 +368,18 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="student dashboard graph added" />
     <MESSAGE value="add students data" />
-    <option name="LAST_COMMIT_MESSAGE" value="add students data" />
+    <MESSAGE value="graph" />
+    <option name="LAST_COMMIT_MESSAGE" value="graph" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>685</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
